@@ -61,7 +61,7 @@ public class AirPurifier {
         return status + ", speed=" + fanSpeed + ", filter=" + filterLife + "%";
     }
 
-    // ===== Class method (เรียกผ่านชื่อคลาสได้เลย) =====
+    //Class method (เรียกผ่านชื่อคลาสได้เลย)
     public static int getCount() {
         return count;
     }
